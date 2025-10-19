@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Note Application</string>
+    <string name="main_activity">Main Activity</string>
+    <string name="login_activity">Login Activity</string>
+    <string name="user_editText_hint">نام کاربری</string>
+    <string name="password_editText_hint">رمز ورود</string>
+    <string name="enter_button_text">ثبت نام</string>
+    <string name="save_button_text">ذخیره</string>
+    <string name="newNote_title">عنوان یادداشت</string>
+    <string name="newNote_description">توضیحات یادداشت</string>
+    <string name="edit_button_text">ویرایش</string>
+    <string name="delete_button_text">حذف</string>
+    <string name="add_button">add</string>
+    <string name="new_note">یادداشت جدید</string>
+</resources>

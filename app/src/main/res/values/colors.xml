@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="Black">#000</color>
+    <color name="White">#fff</color>
+    <color name="Primary_Brown">#966048</color>
+    <color name="Primary_Background">#f4e2d4</color>
+    <color name="Login_edittext_Background">#f8ece0</color>
+    <color name="Login_edittext_hint">#bf9483</color>
+</resources>
